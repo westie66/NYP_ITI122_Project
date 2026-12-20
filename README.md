@@ -1,6 +1,6 @@
 # ITI122_Assignment
 WhatsApp Course Enquiry and Enrolment Assistant Project
-
+```
 my-app/
 ├── .git/                      # Git's object database and refs (hidden)
 ├── .github/
